@@ -1,0 +1,16 @@
+Flow Send 3.5 · Windows x64
+Copyright © 2026 zzenitsa
+
+The author permits personal use of Flow Send and sharing the original, unchanged
+installer or distribution archive. No permission is granted to republish the
+author's source code, sell modified copies or distribute them under another name.
+This notice applies only to original Flow Send components. Third-party components
+retain their own licenses and rights, including replacement and debugging of
+the separately invoked FFmpeg executable. See licenses/ and source/BUILD.md.
+
+Разрешено личное использование Flow Send. Можно передавать друзьям оригинальный
+установщик или архив без изменений. Автор не даёт разрешения публиковать его
+исходный код, продавать изменённые копии или распространять их под другим именем.
+Условия относятся только к собственным компонентам Flow Send. Права на сторонние
+компоненты определяются их лицензиями, в том числе право замены и отладки
+отдельно запускаемого FFmpeg. См. licenses/ и source/BUILD.md.
