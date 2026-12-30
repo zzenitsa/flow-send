@@ -1,11 +1,11 @@
-﻿# Set up Flow Send
+# Set up Flow Send
 
 [English home](../README.md) · [Русский](setup.md) · [Enable 2 GB transfers](large-files.en.md)
 
 ## Install or update
 
 1. On Windows 10 or 11 x64 with .NET Framework 4.8, connect Dot to the PC where you want to use Flow Send. Give Dot local computer access in ChatGPT for Windows.
-2. Run Install-FlowSend.exe directly or from the extracted ZIP in your usual Windows account. The installer is unsigned. Keep Windows security protections enabled.
+2. Run Install-FlowSend.exe directly or from the extracted ZIP in your usual Windows account. The EXE has no Windows Authenticode signature. Dot checks a separate release signature during updates. Keep Windows security protections enabled.
 3. The installer opens in Russian on Russian Windows and English otherwise. Switch languages at the top. On first use, select **Install**. If the skill is already installed, **Update** keeps your pairing, folders, exclusions, channels and posting history. **Update and configure** also opens settings. To change only the language, reopen the installer, select the language and click Update.
 4. If the installer reports unknown changes, keep the current files. Check which local edits are involved before trying again. Do not delete the skill or reset the bot to fix an update.
 
@@ -49,7 +49,7 @@ Choose **Save settings**. To keep 50 MB per file in DMs and channels, choose **N
 
 ## Check without sending
 
-Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Expect version 3.4. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
+Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Check that the version matches your installer. For this release, expect 3.5. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
 
 Ask “Show my four most recent FlowFrames folders and suggest tags for My best edits. Do not post.” Dot samples up to ten different clips per folder and may inspect more frames from an uncertain clip. The model sees these thumbnails in your session. Check the selection and tags before approving a channel post.
 
