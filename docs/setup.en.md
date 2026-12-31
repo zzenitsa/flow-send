@@ -5,7 +5,7 @@
 ## Install or update
 
 1. On Windows 10 or 11 x64 with .NET Framework 4.8, connect Dot to the PC where you want to use Flow Send. Give Dot local computer access in ChatGPT for Windows.
-2. Run Install-FlowSend-v3.6.exe directly or from the extracted ZIP in your usual Windows account. The EXE has no Windows Authenticode signature. Dot checks a separate release signature during updates. Keep Windows security protections enabled.
+2. Run Install-FlowSend-v3.7.exe directly or from the extracted ZIP in your usual Windows account. The EXE has no Windows Authenticode signature. Dot checks a separate release signature during updates. Keep Windows security protections enabled.
 3. The installer opens in Russian on Russian Windows and English otherwise. Switch languages at the top. On first use, select **Install**. If the skill is already installed, **Update** keeps your pairing, folders, exclusions, channels and posting history. **Update and configure** also opens settings. To change only the language, reopen the installer, select the language and click Update.
 4. If the installer reports unknown changes, keep the current files. Check which local edits are involved before trying again. Do not delete the skill or reset the bot to fix an update.
 
@@ -49,7 +49,7 @@ Choose **Save settings**. To keep 50 MB per file in DMs and channels, choose **N
 
 ## Check without sending
 
-Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Check that the version matches your installer. For this release, expect 3.6. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
+Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Check that the version matches your installer. For this release, expect 3.7. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
 
 Ask “Show my four most recent FlowFrames folders and suggest tags for My best edits. Do not post.” Dot samples up to ten different clips per folder and may inspect more frames from an uncertain clip. The model sees these thumbnails in your session. Check the selection and tags before approving a channel post.
 
@@ -67,7 +67,7 @@ FlowFrames thumbnails are encrypted for this Windows user. Cached frames can be 
 
 ## Updates in Dot
 
-From 3.3 or earlier, run Install-FlowSend-v3.6.exe once and select Update. From 3.4 onwards, ask Dot directly.
+From 3.5 or earlier, run Install-FlowSend-v3.7.exe once and select Update. From 3.6 onwards, Dot recognizes versioned installers.
 
 - “Check for Flow Send updates” looks up the latest stable GitHub release.
 - “Yes, update it” after a suggestion authorizes that exact version. Finish any active transfers first. Dot checks the installed version afterwards.
@@ -75,7 +75,7 @@ From 3.3 or earlier, run Install-FlowSend-v3.6.exe once and select Update. From 
 
 A short separate process checks GitHub after an ordinary command, at most once per day. The request contains no file names, Telegram IDs or credentials. Dot can show the result on your next request. There is no resident service.
 
-Dot verifies the release URL, version, file size, SHA-256 and detached signature in Install-FlowSend-v3.6.exe.sig. Manual installation only requires the EXE. The update signature is separate from Windows code signing. If verification fails, leave that copy unopened and review the release page.
+Dot verifies the release URL, version, file size, SHA-256 and detached signature in Install-FlowSend-v3.7.exe.sig. Manual installation only requires the EXE. The update signature is separate from Windows code signing. If verification fails, leave that copy unopened and review the release page.
 
 ## Faster private delivery
 
@@ -87,12 +87,20 @@ Ask Dot to “Enable automatic Flow Send downloads”. The next scheduled check 
 
 ## Trusted recipients
 
-1. On the final settings screen, open **Trusted recipients**. You can also ask Dot to manage recipients. Choose **Add recipient** and enter a unique name.
-2. Select **Create link**. Share it privately and leave the window open. The link expires in ten minutes. Your friend opens your bot and taps **Start**.
-3. Choose **Verify ID**. Check the numeric ID with your friend over a separate, trusted conversation. If the ID is wrong, decline. Only approve the intended account.
+1. Tell Dot “Invite Alex as a trusted recipient.” Give Dot a unique name, a private numeric Telegram ID and a link lifetime. Choose 10 or 15 minutes, one to three days, or another duration between one minute and 72 hours.
+2. Share the link privately. When your friend taps **Start**, ask Dot to check it promptly. Dot accepts a fresh Start from the exact account in the last ten minutes. If the event is unavailable, have your friend tap Start again using the same valid link. You can ask Dot to wait while your friend taps.
+3. Check the name and ID with your friend before you confirm. Only your approval enables delivery. The invitation expires, trust stays until you remove it. Ask Dot to list or cancel pending invitations. For manual setup, ask Dot to open the window. Without an ID, keep the setup window open for the ten-minute check.
 4. Ask Dot to send a PDF, song, episode or clip folder to that name. Dot shows the private recipient and exact selection. Confirm within 15 minutes. A request to send immediately skips the second question for that transfer only. Unclear choices still require your input.
 
 For “all clips of Lucy”, Dot samples folders before sending, including unnamed ones. A small sample may miss a scene. The 60 FPS rule applies only to FlowFrames. If Telegram cannot play a format such as MKV, ask to send it as a file.
 
 Ask Dot to rename or remove a recipient. Removal blocks further requests, including subsequent albums. It cannot recall data already submitted to Telegram. Windows protects recipients separately from the owner pairing. The bot checks the one-time Start only during pairing. It does not answer file requests.
 
+
+## History and idle preparation
+
+Ask “What did I send Alex yesterday?” or “How many clips arrived?” Windows protects local history, starting with 3.7. If Telegram rejected a transfer, ask “Continue the last transfer.” Check the recipient and remaining files before approving. If a receipt is missing, check the chat first.
+
+For a large folder, ask “Index file names in this folder.” Try “Show my character catalog” or “Check clip quality in this folder.” Visual matches are suggestions that Dot needs to check.
+
+Idle preparation is off by default. Ask “Prepare new clips while my PC is idle” to allow sessions of up to 15 minutes after FlowFrames requests. Flow Send checks one recent clip at a time and pauses for activity, games or rendering. Ask “Turn off idle preparation” to stop.

@@ -1,6 +1,6 @@
 # Built-in FFmpeg 9.1
 
-Flow Send calls FFmpeg as a separate program for frame rate checks, JPEG previews and thumbnails. The installer contains a Windows x64 build of [FFmpeg](https://ffmpeg.org/) under the [GNU LGPL 2.1 or later](../licenses/FFmpeg-LGPL-2.1.txt). No upstream source files were changed. The [release ZIP](https://github.com/zzenitsa/flow-send/releases/download/v3.6/Flow-Send-v3.6-Windows-x64.zip) contains the matching source archive, this build recipe and the license. The separate EXE contains the same decoder. The FFmpeg project has no affiliation with Flow Send.
+Flow Send calls FFmpeg as a separate program for frame rate checks, JPEG previews and thumbnails. The installer contains a Windows x64 build of [FFmpeg](https://ffmpeg.org/) under the [GNU LGPL 2.1 or later](../licenses/FFmpeg-LGPL-2.1.txt). No upstream source files were changed. The [release ZIP](https://github.com/zzenitsa/flow-send/releases/download/v3.7/Flow-Send-v3.7-Windows-x64.zip) contains the matching source archive, this build recipe and the license. The separate EXE contains the same decoder. The FFmpeg project has no affiliation with Flow Send.
 
 ## Rebuild
 
