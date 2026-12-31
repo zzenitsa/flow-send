@@ -3,12 +3,12 @@
 ![Flow Send for Dot. A video and an After Effects project in a Telegram DM, and a FlowFrames channel album with Mikey from Tokyo Revengers.](docs/flowframes-channel.webp)
 
 <p align="center">
-  Ask <strong>Dot</strong> to send a PC file to your Telegram inbox or turn SVFI and FlowFrames clips into channel albums.
+  Ask <strong>Dot</strong> to send files to your Telegram inbox, share an episode with a friend or publish FlowFrames albums.
 </p>
 
 <p align="center">
-  <a href="https://github.com/zzenitsa/flow-send/releases/latest/download/Install-FlowSend.exe"><img src="docs/download.svg" alt="Download Flow Send for Windows x64" width="216" height="44"></a>&nbsp;
-  <a href="https://github.com/zzenitsa/flow-send/releases/latest/download/Flow-Send-Windows-x64.zip"><img src="docs/zip.svg" alt="Download the ZIP with guides and FFmpeg source" width="84" height="44"></a>
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.6/Install-FlowSend-v3.6.exe"><img src="docs/download.svg" alt="Download Flow Send for Windows x64" width="216" height="44"></a>&nbsp;
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.6/Flow-Send-v3.6-Windows-x64.zip"><img src="docs/zip.svg" alt="Download the ZIP with guides and FFmpeg source" width="84" height="44"></a>
 </p>
 
 <p align="center">
@@ -28,10 +28,19 @@ Open a new Dot chat and ask **“Check Flow Send without sending anything.”** 
   <a href="docs/ui/channels-en.png"><img alt="Choose DMs only or connect a channel" src="docs/ui/channels-en.png" width="46%"></a>
 </p>
 
+## Trusted recipients
+
+**“Send Alex episode 5.”** Dot finds the file and shows Alex’s saved Telegram ID and the selection. Approve once, or say **“Send Alex episode 5 now without asking again”** for this transfer only.
+
+Open **Trusted recipients** on the review screen. Share a private invite, wait for **Start**, then verify the ID with your friend. Friends can receive files. Only you can request them in Dot.
+
+<p align="center"><img src="docs/ui/trusted-en.png" width="600" alt="Trusted recipients with example names and Telegram IDs"></p>
+
 ## Try it in Dot
 
 | Ask Dot | What you get |
 | --- | --- |
+| Send Alex all my FlowFrames clips of Lucy | Dot checks folders by frame, including folders with unrelated names, then prepares one selection. |
 | DM me Final.mp4 and my After Effects project | A playable video and the original project in your private chat. |
 | Send this photo as a file | The original image as a document. |
 | Preview my last four SVFI folders and suggest tags | A draft grouped by character. Nothing gets posted. |

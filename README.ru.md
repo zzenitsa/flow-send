@@ -3,12 +3,12 @@
 ![Flow Send для Dot. В личном чате Telegram ролик и проект After Effects, в канале FlowFrames подборка с Астой из Black Clover.](docs/flowframes-channel.ru.webp)
 
 <p align="center">
-  Попросите <strong>Dot</strong> прислать файл с ПК в личный чат Telegram или собрать из роликов SVFI и FlowFrames альбомы для канала.
+  Попросите <strong>Dot</strong> прислать файл в Telegram, отправить серию другу или собрать альбомы FlowFrames для канала.
 </p>
 
 <p align="center">
-  <a href="https://github.com/zzenitsa/flow-send/releases/latest/download/Install-FlowSend.exe"><img src="docs/download.ru.svg" alt="Скачать Flow Send для Windows x64" width="216" height="44"></a>&nbsp;
-  <a href="https://github.com/zzenitsa/flow-send/releases/latest/download/Flow-Send-Windows-x64.zip"><img src="docs/zip.svg" alt="Скачать ZIP с инструкциями и исходниками FFmpeg" width="84" height="44"></a>
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.6/Install-FlowSend-v3.6.exe"><img src="docs/download.ru.svg" alt="Скачать Flow Send для Windows x64" width="216" height="44"></a>&nbsp;
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.6/Flow-Send-v3.6-Windows-x64.zip"><img src="docs/zip.svg" alt="Скачать ZIP с инструкциями и исходниками FFmpeg" width="84" height="44"></a>
 </p>
 
 <p align="center">
@@ -27,6 +27,14 @@
   <a href="docs/ui/account-ru.png"><img alt="Проверка имени и ID перед привязкой" src="docs/ui/account-ru.png" width="46%"></a>&nbsp;
   <a href="docs/ui/channels-ru.png"><img alt="Настройка каналов и выбор личного чата" src="docs/ui/channels-ru.png" width="46%"></a>
 </p>
+
+## Доверенные получатели
+
+**«Скинь Шере пятую серию».** Dot найдёт файл, покажет сохранённый Telegram ID Шеры и состав отправки. Подтвердите выбор или скажите **«Скинь Шере пятую серию сразу»** для разовой отправки без второго вопроса.
+
+На экране проверки настроек выберите **Доверенные получатели**. Передайте ссылку другу, дождитесь **Start** и сверьте ID. Друг сможет получать файлы. Запрашивать их в Dot можете только вы.
+
+<p align="center"><img src="docs/ui/trusted-ru.png" width="600" alt="Список получателей с демонстрационными именами и ID"></p>
 
 ## Что сказать Dot
 
