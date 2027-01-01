@@ -1,4 +1,4 @@
-Flow Send 3.7 · Windows x64
+Flow Send 3.8 · Windows x64
 Copyright © 2026 zzenitsa
 
 The author permits personal use of Flow Send and sharing the original, unchanged

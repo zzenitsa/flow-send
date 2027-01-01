@@ -5,7 +5,7 @@
 ## Install or update
 
 1. On Windows 10 or 11 x64 with .NET Framework 4.8, connect Dot to the PC where you want to use Flow Send. Give Dot local computer access in ChatGPT for Windows.
-2. Run Install-FlowSend-v3.7.exe directly or from the extracted ZIP in your usual Windows account. The EXE has no Windows Authenticode signature. Dot checks a separate release signature during updates. Keep Windows security protections enabled.
+2. Run Install-FlowSend-v3.8.exe directly or from the extracted ZIP in your usual Windows account. The EXE has no Windows Authenticode signature. Dot checks a separate release signature during updates. Keep Windows security protections enabled.
 3. The installer opens in Russian on Russian Windows and English otherwise. Switch languages at the top. On first use, select **Install**. If the skill is already installed, **Update** keeps your pairing, folders, exclusions, channels and posting history. **Update and configure** also opens settings. To change only the language, reopen the installer, select the language and click Update.
 4. If the installer reports unknown changes, keep the current files. Check which local edits are involved before trying again. Do not delete the skill or reset the bot to fix an update.
 
@@ -49,7 +49,7 @@ Choose **Save settings**. To keep 50 MB per file in DMs and channels, choose **N
 
 ## Check without sending
 
-Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Check that the version matches your installer. For this release, expect 3.7. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
+Start a new chat and ask “Check Flow Send on this PC in my usual Windows account. Show my version and setup without sending anything.” Check that the version matches your installer. For this release, expect 3.8. If Dot cannot verify the profile, check the selected PC and Windows account before entering any credentials again.
 
 Ask “Show my four most recent FlowFrames folders and suggest tags for My best edits. Do not post.” Dot samples up to ten different clips per folder and may inspect more frames from an uncertain clip. The model sees these thumbnails in your session. Check the selection and tags before approving a channel post.
 
@@ -67,7 +67,7 @@ FlowFrames thumbnails are encrypted for this Windows user. Cached frames can be 
 
 ## Updates in Dot
 
-From 3.5 or earlier, run Install-FlowSend-v3.7.exe once and select Update. From 3.6 onwards, Dot recognizes versioned installers.
+From 3.5 or earlier, run Install-FlowSend-v3.8.exe once and select Update. From 3.6 onwards, Dot recognizes versioned installers.
 
 - “Check for Flow Send updates” looks up the latest stable GitHub release.
 - “Yes, update it” after a suggestion authorizes that exact version. Finish any active transfers first. Dot checks the installed version afterwards.
@@ -75,7 +75,7 @@ From 3.5 or earlier, run Install-FlowSend-v3.7.exe once and select Update. From 
 
 A short separate process checks GitHub after an ordinary command, at most once per day. The request contains no file names, Telegram IDs or credentials. Dot can show the result on your next request. There is no resident service.
 
-Dot verifies the release URL, version, file size, SHA-256 and detached signature in Install-FlowSend-v3.7.exe.sig. Manual installation only requires the EXE. The update signature is separate from Windows code signing. If verification fails, leave that copy unopened and review the release page.
+Dot verifies the release URL, version, file size, SHA-256 and detached signature in Install-FlowSend-v3.8.exe.sig. Manual installation only requires the EXE. The update signature is separate from Windows code signing. If verification fails, leave that copy unopened and review the release page.
 
 ## Faster private delivery
 
@@ -104,3 +104,9 @@ Ask “What did I send Alex yesterday?” or “How many clips arrived?” Windo
 For a large folder, ask “Index file names in this folder.” Try “Show my character catalog” or “Check clip quality in this folder.” Visual matches are suggestions that Dot needs to check.
 
 Idle preparation is off by default. Ask “Prepare new clips while my PC is idle” to allow sessions of up to 15 minutes after FlowFrames requests. Flow Send checks one recent clip at a time and pauses for activity, games or rendering. Ask “Turn off idle preparation” to stop.
+
+## FlowFrames queue
+
+Ask “Show my last two SVFI folders grouped by character.” Check the names, channel, clip counts and hashtags. If the selection looks mixed, ask “Show every clip with its number.” Say “Remember these characters” to reuse the grouping next time.
+
+If a transfer stops, ask “What’s left in the queue?” Confirm the channel and remaining clips before asking Dot to continue. When Telegram hasn’t confirmed a delivery, check the channel first. History only includes retained local records. Private tests never count as channel posts.
