@@ -5,11 +5,11 @@
 <p align="center">Попросите Dot отправить файл с компьютера в Telegram или опубликовать подборку FlowFrames по персонажам.</p>
 
 <p align="center">
-  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.8/Install-FlowSend-v3.8.exe"><img src="docs/download.ru.svg" width="216" height="44" alt="Скачать Flow Send 3.8 для Windows x64"></a>&nbsp;
-  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.8/Flow-Send-v3.8-Windows-x64.zip"><img src="docs/zip.svg" width="84" height="44" alt="ZIP с установщиком, инструкциями и исходниками FFmpeg"></a>
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.8.1/Install-FlowSend-v3.8.1.exe"><img src="docs/download.ru.svg" width="216" height="44" alt="Скачать Flow Send 3.8.1 для Windows x64"></a>&nbsp;
+  <a href="https://github.com/zzenitsa/flow-send/releases/download/v3.8.1/Flow-Send-v3.8.1-Windows-x64.zip"><img src="docs/zip.svg" width="84" height="44" alt="ZIP с установщиком, инструкциями и исходниками FFmpeg"></a>
 </p>
 
-<p align="center"><a href="docs/setup.md">Настройка</a> &nbsp; · &nbsp; <a href="docs/large-files.md">Файлы до 2 ГБ</a> &nbsp; · &nbsp; <a href="https://github.com/zzenitsa/flow-send/releases/tag/v3.8">Что нового в 3.8</a></p>
+<p align="center"><a href="docs/setup.md">Настройка</a> &nbsp; · &nbsp; <a href="docs/large-files.md">Файлы до 2 ГБ</a> &nbsp; · &nbsp; <a href="https://github.com/zzenitsa/flow-send/releases/tag/v3.8.1">Что нового в 3.8.1</a></p>
 
 ## Что написать Доту
 
@@ -23,6 +23,8 @@
 
 **Пишите Доту на своём ПК.** Через Telegram бот доставляет файлы. Люди, которые напишут боту, не смогут посмотреть ваши папки или запросить файл.
 
+**Уже выкладывали ролики?** Их можно отправить себе или доверенному другу. Журнал канала останется на месте. Если нужны общие хештеги в ЛС, попросите Дота добавить их после всех альбомов.
+
 ## Одна очередь, отдельные альбомы
 
 Допустим, в нескольких папках лежат **19 роликов с Майки и 6 с Дракеном**. Dot проверит выборочные кадры, распределит ролики по героям и покажет план. Хештеги каждого персонажа появятся отдельным сообщением после его последнего альбома.
@@ -33,7 +35,7 @@
 - **Несколько героев в папке.** Попросите Dot показать все ролики на листах с номерами. При быстрой проверке по выборочным кадрам можно пропустить героя. Если нужный персонаж в кадре с другими, сцена остаётся.
 - **Продолжение после обрыва.** Спросите «Что осталось в очереди?». Перед продолжением Dot сверит подтверждения Telegram. Если результат отправки неизвестен, сначала проверьте канал.
 
-### Что ещё умеет 3.8
+### Что ещё умеет 3.8.1
 
 | Попросите Dot | Что получите |
 | :--- | :--- |
@@ -44,7 +46,7 @@
 
 ## Установка на Windows
 
-1. Запустите [Install-FlowSend-v3.8.exe](https://github.com/zzenitsa/flow-send/releases/download/v3.8/Install-FlowSend-v3.8.exe) на Windows 10 или 11 x64. Привяжите отдельного бота и сверьте свой числовой Telegram ID.
+1. Запустите [Install-FlowSend-v3.8.1.exe](https://github.com/zzenitsa/flow-send/releases/download/v3.8.1/Install-FlowSend-v3.8.1.exe) на Windows 10 или 11 x64. Привяжите отдельного бота и сверьте свой числовой Telegram ID.
 2. Проверьте доступ к файлам. При первой установке выбраны все локальные диски. Исключите личные папки или укажите только нужные.
 3. Выберите **«Только ЛС»** или добавьте свой канал. В новом чате напишите Доту **«Проверь Flow Send без отправки файлов»**.
 
